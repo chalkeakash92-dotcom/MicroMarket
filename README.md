@@ -398,7 +398,7 @@ ECommerce/
 
 Make sure the following are installed:
 
-* Java 21
+* Java 25 (LTS)
 * Node.js
 * npm
 * Angular CLI
